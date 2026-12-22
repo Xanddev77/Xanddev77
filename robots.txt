@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xanddev77.github.io/sitemap.xml
